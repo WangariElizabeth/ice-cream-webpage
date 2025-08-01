@@ -1,0 +1,15 @@
+.about-section{
+  text-align: center;
+  /* background-image: url(/images/freepik__the-style-is-candid-image-photography-with-natural__15081.jpeg); */
+  background-repeat:repeat;
+  background-position: cover;
+  margin-top: -1.1%;
+   scroll-margin-top: 180px;
+   color: black;
+}
+.about{
+  color: rgb(247, 33, 175);
+}
+.p{
+  color:black;
+}

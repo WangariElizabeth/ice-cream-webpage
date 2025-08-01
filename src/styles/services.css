@@ -1,0 +1,22 @@
+.services-section{
+  padding: 60px 20px;
+  background-color: beige;
+  text-align: center;
+  scroll-margin-top: 160px;
+}
+.services-section h2{
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+.services-list{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.service-item{
+  background-color: gray;
+  padding: 20px;
+  border-radius: 8px;
+  width: 280px;
+}
