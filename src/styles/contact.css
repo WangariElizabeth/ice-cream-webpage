@@ -31,7 +31,7 @@ textarea{
   min-height: 100px;
 
 }
-button{
+/* button{
   display: inline-block;
   padding: 10px;
   background-color: blue;
@@ -40,7 +40,7 @@ button{
   cursor: pointer;
   border-radius: 8px;
   border: none;
-}
+} */
 .input-wrapper{
   position: relative;
 }

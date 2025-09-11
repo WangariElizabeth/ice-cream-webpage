@@ -1,5 +1,5 @@
 .header{
-  background-color: pink;
+  background-color: rgb(14, 119, 119);
   padding: 20px;
   position: sticky;
   top: 0;
@@ -10,6 +10,7 @@
   font-weight: 900;
   text-transform: uppercase;
   letter-spacing: 2px;
+  color: rgb(247, 211, 7);
 }
 .navbar{
   max-width: 1200px;
@@ -26,4 +27,41 @@ gap:20px;
   font-weight: 500;
   text-decoration: none;
   color: white;
+}
+.theme-toggle{
+  background:transparent;
+  border-radius: 20px;
+  padding: 16px 16px;
+  transition: all 0.3s ease;
+  gap: 6px;
+  border: 2px solid var(--border-color,#ccc);
+
+}
+.theme-switch{
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.switch-root{
+  width: 60px;
+  height: 27px;
+  background-color: #ccc;
+  border-radius: 9999px;
+  position: relative;
+}
+.switch-thumb{
+  display: block;
+  width: 21px;
+  height: 21px;
+  background-color: rgb(255, 255, 255);
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  border-radius: 999999px;
+  will-change: transform;
+  transition: transform 0.2s;
+}
+.switch-root[data-state='checked']{
+  background-color: #333;
+  transform: translate(19px);
 }
